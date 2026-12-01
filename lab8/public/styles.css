@@ -1,0 +1,53 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #203239;
+  background: #f3f6f5;
+  --teal: #145d54;
+  --border: #d5e1df;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { width: min(100% - 36px, 680px); margin-inline: auto; }
+.masthead { background: #123e39; color: #fff; border-bottom: 4px solid #83c4b2; }
+.masthead .shell { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-block: 17px; }
+.masthead span { color: #c8e6de; font-size: .88rem; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.25; }
+h1 { font-size: clamp(1.45rem, 5vw, 1.95rem); }
+h2 { font-size: 1.22rem; margin-bottom: 12px; }
+h3 { font-size: 1.1rem; overflow-wrap: anywhere; }
+h4 { font-size: .91rem; }
+main { padding-block: 24px 36px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+form#composer { display: grid; gap: 8px; }
+label { font-size: .9rem; font-weight: 600; }
+.muted, .empty { color: #4e6563; }
+.muted { font-weight: 400; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; min-width: 0; padding: 9px 11px; border: 1px solid #abbfbc; border-radius: 6px; color: inherit; background: #fff; }
+textarea { resize: vertical; }
+.actions, .comment-form { display: flex; gap: 8px; flex-wrap: wrap; }
+.actions { align-items: center; }
+#composer .actions { margin-top: 3px; }
+button { cursor: pointer; border-radius: 6px; border: 1px solid var(--teal); background: var(--teal); color: #fff; padding: 7px 12px; font-weight: 600; }
+button.secondary { background: #fff; color: var(--teal); border-color: #9cb9b3; }
+button.delete { color: #9b3e41; border-color: #ddbdbe; }
+button:hover { filter: brightness(.94); }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #378275; outline-offset: 2px; }
+#status { min-height: 1.25em; margin: 9px 0; font-size: .88rem; color: var(--teal); }
+#status[data-error] { color: #9b3e41; }
+#feed { display: grid; gap: 14px; }
+.post-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.post-content, .comment-list li { white-space: pre-wrap; overflow-wrap: anywhere; }
+.post-content { margin: 9px 0 14px; line-height: 1.5; }
+.comments { background: #edf4f2; border-radius: 8px; padding: 11px; }
+.comment-list { margin: 7px 0 9px; padding-left: 21px; font-size: .94rem; }
+.comment-form input { flex: 1 1 150px; }
+.comment-form button, .post-header button { font-size: .88rem; }
+.empty { margin: 0; }
+
+@media (max-width: 420px) {
+  .post-header { align-items: start; flex-direction: column; }
+  .card { padding: 14px; }
+}

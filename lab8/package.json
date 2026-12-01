@@ -1,0 +1,9 @@
+{
+  "name": "cse343-mini-twitter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSE343 Lab 8 Mini Twitter REST API and demo",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "5.2.1" }
+}
