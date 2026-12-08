@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Twitter</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <h1>Mini Twitter</h1>
+      <span>CSE343 Lab 9</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="card" aria-labelledby="composer-heading">
+      <h2 id="composer-heading">New post</h2>
+      <form id="composer">
+        <label for="title">Title <span class="muted">(optional)</span></label>
+        <input id="title" name="title" placeholder="Give your post a title">
+        <label for="content">Post</label>
+        <textarea id="content" name="content" rows="3" required placeholder="What’s on your mind?"></textarea>
+        <div class="actions">
+          <button type="submit" id="submit-post">Publish post</button>
+          <button type="button" id="cancel-edit" class="secondary" hidden>Cancel edit</button>
+        </div>
+      </form>
+    </section>
+    <p id="status" role="status"></p>
+    <section aria-labelledby="feed-heading">
+      <h2 id="feed-heading">Feed</h2>
+      <div id="feed"></div>
+    </section>
+  </main>
+  <template id="post-template">
+    <article class="card post">
+      <div class="post-header">
+        <h3 class="post-title"></h3>
+        <div class="actions">
+          <button type="button" class="edit secondary">Edit</button>
+          <button type="button" class="delete secondary">Delete</button>
+        </div>
+      </div>
+      <p class="post-content"></p>
+      <section class="comments">
+        <h4>Comments</h4>
+        <ul class="comment-list"></ul>
+        <form class="comment-form">
+          <input name="content" aria-label="Comment" placeholder="Write a comment" required>
+          <button type="submit" class="secondary">Comment</button>
+        </form>
+      </section>
+    </article>
+  </template>
+</body>
+</html>
