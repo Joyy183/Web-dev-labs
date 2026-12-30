@@ -1,0 +1,22 @@
+{
+  "name": "cse343-mini-twitter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSE343 Lab 10 Mini Twitter",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --runInBand"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "5.2.1",
+    "mongoose": "^8.24.12"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  }
+}
